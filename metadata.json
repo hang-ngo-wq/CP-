@@ -1,0 +1,6 @@
+{
+  "name": "Kyujin Box Campaign Automator",
+  "description": "Cấu hình, phát sinh mã nguồn tự động hóa Python Playwright/Selenium và mô phỏng lập lịch chiến dịch Kyujin Box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Marcellus", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Refined, high-end warm gold color definitions */
+  --color-gold-50: #fdfaf4;
+  --color-gold-100: #f6ebd6;
+  --color-gold-200: #edd2a8;
+  --color-gold-300: #e0b376;
+  --color-gold-400: #d1944c;
+  --color-gold-500: #c17b35; /* Primary luxury warm gold accent */
+  --color-gold-600: #a7612b;
+  --color-gold-700: #874823;
+  --color-gold-800: #68361e;
+  --color-gold-900: #422214;
+  
+  --color-luxury-bg: #050505; /* Deep luxury obsidian black */
+  --color-luxury-card: #0d0d0d; /* Premium sleek card black */
+  --color-luxury-panel: #121212; /* Refined container gray-black */
+  --color-luxury-border: #1a1a1a; /* Crisp subtle dark divider */
+  --color-luxury-border-bright: #282828; /* Active or hover state border */
+}
+
+/* Custom global rules for Sophisticated Dark design theme */
+body {
+  background-color: var(--color-luxury-bg);
+  color: #c8c8c8;
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar styling to fit the premium design language */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-luxury-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-luxury-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-500);
+}
